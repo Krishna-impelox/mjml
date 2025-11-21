@@ -54,7 +54,7 @@ npm install mjml
 
 # Development
 
-To work on MJML, make changes and create merge requests, download and install [yarn](https://yarnpkg.com/lang/en/docs/install/) for easy development.
+To work on MJML, make changes and create pull requests, download and install [yarn](https://yarnpkg.com/lang/en/docs/install/) for easy development.
 
 ```bash
 git clone https://github.com/mjmlio/mjml.git && cd mjml
